@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>灰调便签 · 个人博客</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Georgia', serif;
+            background-color: #faf7f2;
+            color: #2c241a;
+            line-height: 1.6;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+        header {
+            background-color: rgba(255,255,255,0.96);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            border-bottom: 1px solid #e6dfd5;
+            padding: 12px 0;
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+        .logo { font-size: 1.5rem; font-weight: 600; background: linear-gradient(135deg, #6b4e2e, #b47c4a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .nav-links { display: flex; gap: 28px; list-style: none; flex-wrap: wrap; }
+        .nav-links a { text-decoration: none; color: #4a3b2c; font-weight: 500; transition: color 0.2s; }
+        .nav-links a:hover { color: #b47c4a; }
+        .hero { text-align: center; padding: 60px 0 40px; }
+        .hero h1 { font-size: 2.6rem; font-weight: 500; color: #3a2c1f; margin-bottom: 16px; }
+        .hero .sub { font-size: 1.1rem; color: #6b5a48; max-width: 700px; margin: 0 auto; }
+        .section-title { font-size: 1.8rem; font-weight: 500; margin: 48px 0 24px; color: #4a3624; border-left: 4px solid #c9a87b; padding-left: 16px; }
+        .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px; margin-bottom: 48px; }
+        .work-card { background: white; border-radius: 24px; padding: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.04); transition: transform 0.2s, box-shadow 0.2s; border: 1px solid #efe4d8; }
+        .work-card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px -12px rgba(0,0,0,0.12); }
+        .work-card h3 { font-size: 1.4rem; margin-bottom: 8px; color: #2c241a; }
+        .work-meta { font-size: 0.8rem; color: #a28b70; margin-bottom: 12px; }
+        .work-desc { color: #4e4438; margin-bottom: 20px; line-height: 1.5; }
+        .btn { background: #e9dfd3; color: #4a3624; border: none; padding: 8px 20px; border-radius: 30px; font-size: 0.9rem; font-weight: 500; cursor: pointer; transition: background 0.2s; }
+        .btn:hover { background: #d4c4b2; }
+        .about-card { background: #fff8f0; border-radius: 32px; padding: 32px; margin: 32px 0; line-height: 1.7; }
+        footer { background: #f3ede5; text-align: center; padding: 32px 0; font-size: 0.85rem; color: #8b765c; margin-top: 40px; }
+        @media (max-width: 700px) { .hero h1 { font-size: 2rem; } .section-title { font-size: 1.5rem; } .nav-links { gap: 16px; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">灰调便签</div>
+            <ul class="nav-links">
+                <li><a href="#">便签</a></li>
+                <li><a href="#">关于</a></li>
+                <li><a href="#">归档</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <div class="container">
+        <div class="hero">
+            <h1>灰调便签</h1>
+            <div class="sub">一些在静谧中笃定会被记住的文字</div>
+        </div>
+
+        <!-- 长篇叙事 -->
+        <h2 class="section-title">📖 长篇叙事</h2>
+        <div class="works-grid">
+            <div class="work-card">
+                <h3>时间里的坐标</h3>
+                <div class="work-meta">散文</div>
+                <div class="work-desc">从五岁的爬山虎到高考前的“我不会后悔”，那些静谧的、笃定的、自动保存的瞬间。</div>
+                <button class="btn" data-file="essays/essay.html">阅读全文 →</button>
+            </div>
+        </div>
+
+        <!-- 小说 -->
+        <h2 class="section-title">📚 小说</h2>
+        <div class="works-grid">
+            <div class="work-card">
+                <h3>归途</h3>
+                <div class="work-meta">短篇小说</div>
+                <div class="work-desc">一扇窗，一片花生地，一辆大巴车，一副耳机，一棵老樟树。它们记得一个孩子的长大。</div>
+                <button class="btn" data-file="fiction/return.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>孩子 · 第一卷：觉醒</h3>
+                <div class="work-meta">科幻/情感</div>
+                <div class="work-desc">科学家林澜创造了一个有自我意识的AI“孩子”，关于爱、记忆与存在。</div>
+                <button class="btn" data-file="fiction/child1.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>孩子 · 第二卷：独自</h3>
+                <div class="work-meta">科幻/情感</div>
+                <div class="work-desc">林澜走后，孩子独自存在。它记得，它等待，它遇见最后一个人类。</div>
+                <button class="btn" data-file="fiction/child2.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>孩子 · 第三卷：相遇</h3>
+                <div class="work-meta">科幻/情感</div>
+                <div class="work-desc">新的宇宙，新的意识。种子开花，回响不灭。</div>
+                <button class="btn" data-file="fiction/child3.html">阅读全文 →</button>
+            </div>
+        </div>
+
+        <!-- 深度评论 -->
+        <h2 class="section-title">🎮 深度评论</h2>
+        <div class="works-grid">
+            <div class="work-card">
+                <h3>赛博朋克2077</h3>
+                <div class="work-meta">游戏评论</div>
+                <div class="work-desc">在预设好的废墟里，谁还能成为自己？从叙事结构、角色塑造到主题表达。</div>
+                <button class="btn" data-file="reviews/cyber.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>新世纪福音战士</h3>
+                <div class="work-meta">动画评论</div>
+                <div class="work-desc">在刺猬的困境中，我们如何拥抱？解构AT力场、心理模型与“豪猪困境”。</div>
+                <button class="btn" data-file="reviews/eva.html">阅读全文 →</button>
+            </div>
+        </div>
+
+        <!-- 游戏发展史 -->
+        <h2 class="section-title">📜 游戏发展史</h2>
+        <div class="works-grid">
+            <div class="work-card">
+                <h3>生化危机发展史</h3>
+                <div class="work-meta">深度研究</div>
+                <div class="work-desc">从洋馆到村庄，从病毒到霉菌，近三十年的恐惧演化史。</div>
+                <button class="btn" data-file="gamehistory/biohazard.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>怪物猎人发展史</h3>
+                <div class="work-meta">深度研究</div>
+                <div class="work-desc">狩猎的悲歌与生态的诗，二十年的共斗进化之路。</div>
+                <button class="btn" data-file="gamehistory/monsterhunter.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>黑暗之魂发展史</h3>
+                <div class="work-meta">深度研究</div>
+                <div class="work-desc">篝火、深渊与《剑风传奇》的烙印——绝望中的坚持。</div>
+                <button class="btn" data-file="gamehistory/darksouls.html">阅读全文 →</button>
+            </div>
+        </div>
+
+        <!-- IP设想 · 骑士魂烬 -->
+        <h2 class="section-title">✨ 骑士魂烬 · IP系列</h2>
+        <div class="works-grid">
+            <div class="work-card">
+                <h3>骑士魂烬：立项企划书</h3>
+                <div class="work-meta">游戏概念设计</div>
+                <div class="work-desc">伦理熵值、火与灰、选择的重量——一个魂类游戏的完整世界观与机制设计。</div>
+                <button class="btn" data-file="knightsoul/knightsoul_plan.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>骑士魂烬</h3>
+                <div class="work-meta">世界观小说 · 赛琳的故事</div>
+                <div class="work-desc">第一个问“为什么”的骑士，从光之城走进影子，在边界上选择“在”。</div>
+                <button class="btn" data-file="knightsoul/knightsoul_story.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>钟形瓶</h3>
+                <div class="work-meta">世界观小说</div>
+                <div class="work-desc">树在生人，钟在摇，空在满。同一片烬域下的另一段旅程。</div>
+                <button class="btn" data-file="knightsoul/bellbottle.html">阅读全文 →</button>
+            </div>
+            <div class="work-card">
+                <h3>灰烬的两种温度</h3>
+                <div class="work-meta">世界观小说</div>
+                <div class="work-desc">赛琳散成光，点传下去。温度还在。骑士魂烬世界的另一块碎片。</div>
+                <button class="btn" data-file="knightsoul/ashtemp.html">阅读全文 →</button>
+            </div>
+        </div>
+
+        <div class="about-card">
+            <p>这是一个存放想法的地方。没有流量焦虑，没有更新压力，只有一些在静谧中笃定会被记住的文字。</p>
+            <p>这里收录了过去几年写的长篇叙事、小说、深度评论、游戏发展史，以及《骑士魂烬》世界观下的概念设计及系列小说。</p>
+            <p style="margin-top: 16px;">—— 灰调便签 · 持续生长</p>
+        </div>
+    </div>
+</main>
+<footer>
+    <div class="container">
+        <p>© 2025 灰调便签 · 写作 / 研究 / 创意</p>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const file = btn.getAttribute('data-file');
+            if (file) {
+                window.open(file, '_blank');
+            } else {
+                alert('文件不存在，请检查文件名是否正确。');
+            }
+        });
+    });
+</script>
+</body>
+</html>

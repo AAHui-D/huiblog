@@ -1,0 +1,67 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "essays"
+    label: "长篇叙事"
+    folder: "essays"
+    create: true
+    extension: html
+    format: file
+    slug: "{{slug}}"
+    fields:
+      - {label: "文件名", name: "slug", widget: "string"}
+      - {label: "标题", name: "title", widget: "string", default: "无题"}
+      - {label: "正文", name: "body", widget: "markdown"}
+
+  - name: "fiction"
+    label: "小说"
+    folder: "fiction"
+    create: true
+    extension: html
+    format: file
+    slug: "{{slug}}"
+    fields:
+      - {label: "文件名", name: "slug", widget: "string"}
+      - {label: "标题", name: "title", widget: "string", default: "无题"}
+      - {label: "正文", name: "body", widget: "markdown"}
+
+  - name: "reviews"
+    label: "深度评论"
+    folder: "reviews"
+    create: true
+    extension: html
+    format: file
+    slug: "{{slug}}"
+    fields:
+      - {label: "文件名", name: "slug", widget: "string"}
+      - {label: "标题", name: "title", widget: "string", default: "无题"}
+      - {label: "正文", name: "body", widget: "markdown"}
+
+  - name: "gamehistory"
+    label: "游戏发展史"
+    folder: "gamehistory"
+    create: true
+    extension: html
+    format: file
+    slug: "{{slug}}"
+    fields:
+      - {label: "文件名", name: "slug", widget: "string"}
+      - {label: "标题", name: "title", widget: "string", default: "无题"}
+      - {label: "正文", name: "body", widget: "markdown"}
+
+  - name: "knightsoul"
+    label: "骑士魂烬 · IP系列"
+    folder: "knightsoul"
+    create: true
+    extension: html
+    format: file
+    slug: "{{slug}}"
+    fields:
+      - {label: "文件名", name: "slug", widget: "string"}
+      - {label: "标题", name: "title", widget: "string", default: "无题"}
+      - {label: "正文", name: "body", widget: "markdown"}
