@@ -1,7 +1,8 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: 你的AAHui-D/huiblog   
   branch: main
-
+  base_url: https://待填写.workers.dev   
 media_folder: "images"
 public_folder: "/images"
 
